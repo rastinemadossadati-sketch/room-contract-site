@@ -1,62 +1,8 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>سامانه درخواست اتاق</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="top">
-    <div class="brand">خانه‌یار <span>●</span></div>
-    <nav><a href="#about">درباره</a><a href="#register">ثبت درخواست</a><a href="#status">پیگیری</a></nav>
-  </header>
-
-  <main>
-    <section class="hero" id="about">
-      <div>
-        <p class="tag">سامانه درخواست و قرارداد اتاق</p>
-        <h1>برای شروع یک<br><span>اقامت تازه</span></h1>
-        <p class="intro">اطلاعات خود را ثبت کنید تا درخواست شما بررسی شود. دسترسی به مراحل بعدی پس از تأیید مدیر امکان‌پذیر است.</p>
-        <a class="main-button" href="#register">ثبت درخواست</a>
-      </div>
-      <div class="hero-art" aria-hidden="true"><div class="house">⌂</div><div class="art-note">درخواست شما<br>با دقت بررسی می‌شود</div></div>
-    </section>
-
-    <section class="steps">
-      <h2>مراحل کار</h2>
-      <div class="step-grid">
-        <article><b>۱</b><h3>ثبت اطلاعات</h3><p>فرم و مدارک لازم را تکمیل کنید</p></article>
-        <article><b>۲</b><h3>بررسی مدیر</h3><p>درخواست شما بررسی می‌شود</p></article>
-        <article><b>۳</b><h3>تأیید و قرارداد</h3><p>پس از تأیید، مراحل قرارداد انجام می‌شود</p></article>
-      </div>
-    </section>
-
-    <section class="form-section" id="register">
-      <div class="section-title"><p class="tag">فرم متقاضی</p><h2>درخواست ثبت‌نام</h2><p>لطفاً اطلاعات را درست وارد کنید. مدارک فقط برای بررسی درخواست استفاده می‌شوند.</p></div>
-      <form id="requestForm">
-        <div class="fields">
-          <label>نام و نام خانوادگی<input name="fullName" required autocomplete="name" placeholder="نام کامل"></label>
-          <label>شماره موبایل<input name="phone" required inputmode="tel" placeholder="شماره تماس"></label>
-          <label>کد ملی<input name="nationalId" required inputmode="numeric" maxlength="10" placeholder="۱۰ رقم کد ملی"></label>
-          <label>توضیحات<textarea name="intro" rows="3" placeholder="مثلاً: سلام، برای اجاره اتاق درخواست دارم"></textarea></label>
-          <label class="upload">عکس متقاضی<input name="photo" type="file" accept="image/*"><small>فقط فایل تصویر انتخاب کنید</small></label>
-          <label class="upload">ویدئوی معرفی<input name="video" type="file" accept="video/*"><small>فقط فایل ویدئویی انتخاب کنید</small></label>
-        </div>
-        <p class="privacy">توجه: برای حفظ حریم خصوصی، از وارد کردن اطلاعات واقعی در این نسخه آزمایشی خودداری کنید.</p>
-        <button class="main-button" type="submit">ثبت درخواست آزمایشی</button>
-        <p id="formMessage" class="message" role="status"></p>
-      </form>
-    </section>
-
-    <section class="status-section" id="status">
-      <h2>پیگیری درخواست</h2>
-      <p>در نسخه نمایشی، پس از ثبت درخواست، وضعیت آن در همین صفحه نشان داده می‌شود.</p>
-      <div id="statusBox" class="status-box">هنوز درخواستی در این مرورگر ثبت نشده است.</div>
-    </section>
-  </main>
-
-  <footer>خانه‌یار — نمونه اولیه سامانه درخواست اتاق</footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>پنل مدیریت Rastinapi</title><link rel="stylesheet" href="style.css"></head>
+<body><aside><h2>Rastinapi <span>●</span></h2><p>مدیریت سامانه</p><a href="#dash">داشبورد</a><a href="#requests">درخواست‌ها</a><a href="#contracts">قراردادها</a><small>نسخه نمایشی</small></aside>
+<main><header><div><small>خوش آمدید</small><h1>پنل مدیریت</h1></div><b>مدیر سامانه</b></header>
+<section id="dash" class="stats"><article>کل درخواست‌ها<strong id="total">۳</strong></article><article>در انتظار بررسی<strong id="pending">۲</strong></article><article>تأیید شده<strong id="approved">۱</strong></article></section>
+<section id="requests" class="panel"><div class="heading"><div><small>مدیریت متقاضیان</small><h2>درخواست‌های ثبت‌نام</h2></div><label>اطلاعات آزمایشی</label></div><p class="hint">این درخواست‌ها نمونه هستند. تغییر وضعیت فقط در همین مرورگر ذخیره می‌شود.</p><div id="list"></div></section>
+<section id="contracts" class="panel"><small>مرحله بعدی</small><h2>مدیریت قرارداد اتاق</h2><p>پس از اتصال سرور، قرارداد متقاضیان تأییدشده در این بخش نمایش داده می‌شود.</p></section>
+<footer>Rastinapi · پنل نمایشی مدیریت درخواست اتاق</footer></main><script src="script.js"></script></body></html>
